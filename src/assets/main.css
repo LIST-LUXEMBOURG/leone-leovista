@@ -1,0 +1,86 @@
+/*
+© 2025 - Luxembourg Institute of Science and Technology. All Rights Reserved
+This software is licensed under GPL V3.0 Licence -  https://www.gnu.org/licenses/gpl-3.0.txt
+*/
+
+@import "primeicons/primeicons.css";
+
+html {
+  font-size: 14px;
+}
+
+body {
+  min-height: 100vh;
+  max-width: 100vw;
+  color: #fff;
+  background: radial-gradient(135.35% 140.89% at 107.72% -60.35%,
+      rgba(65, 184, 131, 0.4) 0%,
+      rgba(5, 4, 31, 0) 100%),
+    #121116;
+  margin: 0 auto;
+  width: 100%;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.6;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue",
+    sans-serif;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.main-wrapper {
+  display: flex;
+  flex-direction: column;
+  /*background-image: url("background.svg");*/
+  /*background-repeat: no-repeat;*/
+  /*background-attachment: fixed;*/
+  /*background-size: contain;*/
+}
+
+@layer myCustomLayer {
+  .p-dialog .p-dialog-header {
+    background: rgba(148,163,184, 0.7) !important;
+    backdrop-filter: blur(3px) !important;
+    color: #000000 !important;
+  }
+
+   .p-dialog-content {
+    background: rgba(148,163,184, 0.7) !important;
+    backdrop-filter: blur(3px) !important;
+  }
+
+  .custom-table .p-datatable-tbody > tr, .p-datatable .p-datatable-thead > tr > th{
+    color: #000000 !important;
+    background: rgba(148,163,184, 0) !important;
+    /* font-weight: bold !important; */
+  }
+
+  .custom-card {
+    background: rgba(148,163,184, 0) !important;
+  }
+ 
+  .custom-splitter-wrapper  {
+    background: rgba(133, 129, 129, 0) !important;
+    border: 0px solid rgba(255, 255, 255, 0.5) !important;
+  }
+  .custom-splitter-wrapper .p-splitter {
+    background: rgba(133, 129, 129, 0) !important;
+    color: #000000 !important;
+    border: 1px solid rgba(255, 255, 255, 0.5) !important;
+  }
+  .custom-splitter-wrapper .p-splitter-gutter-handle{
+    background: rgba(255, 255, 255, 0.5) !important;
+  }
+   .custom-splitter-wrapper .p-splitter-panel {
+    border-radius: 8px;
+  } 
+  
+  .custom-splitter-wrapper textarea {
+    background: rgba(255, 255, 255, 0) !important;
+    color: #000000 !important;
+    border: 0px solid rgba(255, 255, 255, 0.5) !important;
+    opacity: 1 !important;
+  }
+}

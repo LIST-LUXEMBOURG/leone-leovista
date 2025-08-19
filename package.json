@@ -1,0 +1,25 @@
+{
+  "name": "primevue-quickstart-create-vue",
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "cesium": "^1.116.0",
+    "chart.js": "^4.4.1",
+    "pinia": "^3.0.3",
+    "primeflex": "^3.3.1",
+    "primeicons": "^6.0.1",
+    "primevue": "^3.35.0",
+    "satellite.js": "^5.0.0",
+    "vue": "^3.2.41",
+    "vue-virtual-scroller": "^2.0.0-beta.8"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "vite": "6.3.4",
+    "vite-plugin-static-copy": "^2.3.0"
+  }
+}
